@@ -1,5 +1,8 @@
 class Solution {
     public void moveZeroes(int[] nums) {
+        //here we are using 2 variable i,j 
+        //i take cares of slowly traversing and maintains to swap zeores
+        //j take cares to find non zeros
         int n=nums.length;
         int i=0;
         int j=0;
