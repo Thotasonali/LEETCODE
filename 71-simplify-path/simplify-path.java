@@ -15,7 +15,7 @@ class Solution {
             }
             else{
                 stack.addLast(s);
-                System.out.println("s"+s);
+               // System.out.println("s"+s);
             }
 
 
