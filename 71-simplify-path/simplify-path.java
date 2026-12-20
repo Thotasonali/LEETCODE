@@ -24,8 +24,13 @@ class Solution {
             return "/";
         }
         
-
-        return "/"+String.join("/",stack);
+        StringBuilder sb = new StringBuilder( );
+        for (String dir : stack) {
+            sb.append('/').append(dir);
+        }
+        return sb.toString();
+        //return "/"+String.join("/",stack);
     }  
 }
     
+// we can use string builder instead of join
