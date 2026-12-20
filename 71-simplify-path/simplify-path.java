@@ -33,4 +33,4 @@ class Solution {
     }  
 }
     
-// we can use string builder instead of join
+// we can use string builder instead of join it makes faster
